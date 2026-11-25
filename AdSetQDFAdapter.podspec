@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'AdSetQDFAdapter'
-  s.version          = '2.0.1.5'
+  s.version          = '2.0.1.6'
   s.summary          = 'AdSetQDF（和智动力）渠道适配器'
   s.description      = 'AdSetQDF（和智动力）渠道适配器'
   s.homepage         = 'https://github.com/OSETSDK/AdSetQDFAdapter'
