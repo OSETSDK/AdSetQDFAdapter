@@ -1,8 +1,8 @@
 Pod::Spec.new do |s|
   s.name             = 'AdSetQDFAdapter'
-  s.version          = '2.0.1.7'
-  s.summary          = 'AdSetQDF iOS 渠道适配器'
-  s.description      = 'AdSetQDF iOS 渠道适配器'
+  s.version          = '2.0.1.8'
+  s.summary          = 'AdSetQDF iOS 适配器'
+  s.description      = 'AdSetQDF iOS 适配器'
   s.homepage         = 'https://github.com/OSETSDK/AdSetQDFAdapter'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'shenshi' => 'yaohaofei@shenshiads.com' }
@@ -15,7 +15,7 @@ Pod::Spec.new do |s|
   s.platform         = :ios, '13.0'
   s.swift_versions   = '5.0'
 
-  # 相对路径在 monorepo（channel/<id>/）和分发仓（仓根）里一致，同一份 podspec 两边通用。
+  # 源码目录和分发仓采用相同的相对路径，可共用这份 podspec。
   s.vendored_frameworks = 'AdSetQDFAdapter.xcframework'
   s.frameworks          = 'Foundation', 'UIKit'
 

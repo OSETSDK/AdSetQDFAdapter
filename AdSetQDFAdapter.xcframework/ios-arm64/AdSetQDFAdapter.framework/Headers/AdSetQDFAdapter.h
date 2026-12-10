@@ -1,7 +1,7 @@
 //
 //  AdSetQDFAdapter.h
 //  AdSetQDFAdapter
-//  AdSetQDF iOS 渠道适配器
+//  AdSetQDF iOS 适配器
 //
 
 #import <Foundation/Foundation.h>
